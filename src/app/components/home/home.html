@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Barbearia Premium</title>
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="card">
+      
+      <div class="icon">
+        ✂️
+      </div>
+
+      <h1>Barbearia Premium</h1>
+      <p class="subtitle">Entre para agendar seu horário</p>
+
+      <form (ngSubmit)="login(usuario.value, senha.value)">
+        <label>Usuário</label>
+       <input type="text" #usuario placeholder="digite o usuário">
+
+        <label>Senha</label>
+        <input type="password" #senha placeholder="digite a senha">
+
+        <button type="submit">Entrar</button>
+        <a href="" class="cadastro">cadastra-se</a>
+        
+
+        <p style="color: red; text-align: center;">
+          {{ erro }}
+        </p>
+          
+      </form>
+
+      
+
+    </div>
+  </div>
+
+
+
+
+</body>
+</html>
